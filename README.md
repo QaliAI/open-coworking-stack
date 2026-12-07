@@ -4,6 +4,8 @@
 
 A free resource from [CoworkingSpace.ai](https://www.coworkingspace.ai/).
 
+[Built by Rubin James](https://rubinjames.com/work/open-coworking-stack)
+
 [**Browse the tools →**](https://open-coworking-stack.vercel.app/directory/) ·
 [Setup guides](https://open-coworking-stack.vercel.app/guides/) ·
 [Build my tech stack](https://open-coworking-stack.vercel.app/stack-builder/) ·
